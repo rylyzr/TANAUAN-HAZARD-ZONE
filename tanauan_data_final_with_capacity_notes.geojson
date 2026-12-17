@@ -1,0 +1,311 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "1",
+        "name": "Brgy. San Roque Coastal Zone",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Coastal barangay in Tanauan along Leyte Gulf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0207,
+          11.1093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "2",
+        "name": "Brgy. Canramos Coastal Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Poblacion coastal low-lying area in Tanauan along Leyte Gulf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0144,
+          11.1088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "3",
+        "name": "Brgy. Bislig Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Coastal and low-lying area in Brgy. Bislig, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0322,
+          11.0764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "4",
+        "name": "Brgy. Pago Low-Lying Sector",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Low-lying sector in Brgy. Pago, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0024,
+          11.1052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "5",
+        "name": "Brgy. Cabuynan Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "Low-lying area in Brgy. Cabuynan, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0266,
+          11.0807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "6",
+        "name": "Brgy. Limbuhan Daku Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "Low-lying area in Brgy. Limbuhan Daku, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0162,
+          11.0622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "7",
+        "name": "Brgy. San Miguel Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Low-lying coastal and poblacion area in Brgy. San Miguel, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0137,
+          11.1135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "8",
+        "name": "Brgy. Sta. Cruz Low-Lying Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Coastal low-lying zone in Brgy. Sta. Cruz, Tanauan along Leyte Gulf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.019,
+          11.116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "9",
+        "name": "Brgy. Limbuhan Guti Terrain Zone",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "Terrain zone in Brgy. Limbuhan Guti, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0235,
+          11.0672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "10",
+        "name": "Tanauan National High School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Secondary school designated as an evacuation site in Tanauan, Leyte"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0142,
+          11.105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "11",
+        "name": "Brgy. Canramos Resilient Shelter Area",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Resilient school building-cum-evacuation center in Brgy. Canramos, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0147,
+          11.1059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "12",
+        "name": "San Roque Elementary School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Coastal barangay evacuation site in Brgy. San Roque, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0213,
+          11.1111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "13",
+        "name": "EVSU School Building",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "EVSU Tanauan campus school building evacuation site in Brgy. San Miguel, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.01237,
+          11.10883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "14",
+        "name": "Assumption Academy",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Private school evacuation site in Brgy. Buntay, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.01755,
+          11.11207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "15",
+        "name": "Our Lady of Assumption Parish",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Parish church evacuation site in Brgy. Buntay, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.01748,
+          11.11281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "16",
+        "name": "Camire Elementary School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Evacuation buildings in Brgy. Camire, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9919,
+          11.1179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "17",
+        "name": "Cabuynan Elementary School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Elementary school evacuation site serving Brgy. Cabuynan, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0249,
+          11.0817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "18",
+        "name": "Licod Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Evacuation site in Brgy. Licod, Tanauan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0166,
+          11.1125
+        ]
+      }
+    }
+  ]
+}
